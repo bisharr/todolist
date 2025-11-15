@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* optional: your custom global styles */
+body {
+  @apply bg-slate-100 text-slate-900;
+}
